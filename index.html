@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta name="description" content="Independent eMotion Designer">
+  <title>VADIM_Portfolio</title>
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.dataset.intro = 'pending';
+      document.addEventListener('DOMContentLoaded', () => {
+        if (document.documentElement.dataset.intro === 'pending') {
+          delete document.documentElement.dataset.intro;
+        }
+      }, { once: true });
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script defer src="js/navigation.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <div class="site-intro" aria-hidden="true">
+    <div class="intro-stage">
+      <video width="1662" height="738" data-src="assets/video/portfolio-intro.mp4?v=252" autoplay muted playsinline preload="auto"></video>
+      <img class="intro-logo" src="assets/images/portfolio-logo.webp" width="1679" height="539" alt="">
+    </div>
+  </div>
+  <div id="site">
+    <a class="skip-link" href="#about">Skip to studio introduction</a>
+    <header class="header">
+      <div class="header-inner grid-shell">
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-menu">
+          <span class="mark" aria-hidden="true"><img class="wordmark compact-logo" src="assets/images/Logo_SHORT.webp" width="628" height="488" alt=""></span>
+          <span class="menu-dash" aria-hidden="true">—</span>
+          <span class="menu-label" aria-hidden="true"><span class="menu-label-open">[MENU]</span><span class="menu-label-close">[CLOSE]</span></span>
+        </button>
+        <a class="header-brand" href="#home">
+          <img class="wordmark" src="assets/images/portfolio-logo.webp" width="1679" height="539" alt="MoGraph VADIM logo">
+        </a>
+        <div class="header-contact">
+          <a class="action" href="#contact"><span>Get in touch</span><span class="trailing" aria-hidden="true">↗</span></a>
+        </div>
+        <nav id="site-menu" class="menu" aria-label="Main navigation" inert>
+          <a href="#home">Home<span aria-hidden="true">↗</span></a>
+          <a href="#about">About<span aria-hidden="true">↗</span></a>
+          <a href="#services">Services<span aria-hidden="true">↗</span></a>
+          <a href="#work">Work<span aria-hidden="true">↗</span></a>
+          <a href="#contact">Contact<span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="home" tabindex="-1" aria-labelledby="hero-title">
+        <div class="hero-atmosphere" aria-hidden="true"></div>
+        <div class="hero-graphic" aria-hidden="true">
+          <img class="wordmark" src="assets/images/PortfolioLogo_Extendend.webp" width="1880" height="539" alt="">
+        </div>
+        <img class="hero-portrait" alt="" fetchpriority="high" src="assets/images/hero-identity-neck.webp">
+        <div class="hero-fade" aria-hidden="true"></div>
+        <div class="hero-inner grid-shell">
+          <p class="hero-note mono">Designing bold<br>landing pages that make<br>every scroll count.</p>
+          <p class="hero-date mono"><span class="lime">&nbsp;</span><br><time>&nbsp;</time></p>
+          <div class="hero-story">
+            <h1 class="display hero-title" id="hero-title"><span>From simple</span><span>Pixels to sharp</span><span class="lime">Stories.</span></h1>
+            <div class="hero-actions">
+              <span class="mono"><b class="lime">©</b> 2020 — 2026</span>
+              <a class="action" href="#contact"><span>Let’s talk</span><span class="trailing" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <aside class="hero-preview" aria-label="Project previews">
+            <div class="preview-head">
+              <div class="preview-captions" aria-live="polite">
+                <p class="mono" data-preview-copy="">Uzum<br><span class="lime">Brand Campaign</span> (’26)</p>
+              </div>
+              <div class="arrows">
+                <button type="button" aria-label="Previous preview"><span aria-hidden="true">‹</span></button>
+                <button type="button" aria-label="Next preview"><span aria-hidden="true">›</span></button>
+              </div>
+            </div>
+            <div class="preview-viewport cut">
+              <a class="preview-image" href="#work" aria-label="Explore Uzum in Selected Work" data-preview-image="">
+                <img alt="Uzum shopping app on a phone surrounded by purple and gold ribbons" src="assets/images/UZUM.png">
+              </a>
+            </div>
+          </aside>
+        </div>
+      </section>
+      <section class="studio section-space" id="about" tabindex="-1" aria-labelledby="studio-title">
+        <div class="grid-shell studio-grid">
+          <p class="mono studio-note">Design with<br>purpose, build<br>with care.</p>
+          <h2 class="display studio-title" id="studio-title"><span>Start from</span><span><em>Zero.</em> Break</span><span>The grid.</span></h2>
+          <div class="studio-copy">
+            <p class="mono">I create clean, bold websites for brands that want to stand out and give people a reason to keep scrolling.</p>
+            <a class="action" href="#contact"><span>Let’s talk</span><span class="trailing" aria-hidden="true">↗</span></a>
+          </div>
+          <article class="tools-card panel cut">
+            <h3>Tools that<br>power every pixel</h3>
+            <div class="tools-icons" aria-hidden="true"><i class="figma-tool">◉</i><i>◆</i><i>◎</i><i>✦</i><i>▶</i><i>✕</i><i>◒</i></div>
+            <blockquote>
+              <span class="quote-glyph" aria-hidden="true">“</span>
+              <div>
+                <p class="mono">I strip away everything that doesn’t serve the story.</p>
+                <cite class="mono">— Vadim Li</cite>
+              </div>
+            </blockquote>
+          </article>
+          <div class="studio-cards">
+            <div class="who mono"><span>Who am I</span><i></i></div>
+            <article class="profile-card panel cut">
+              <span class="profile-brand"><img class="wordmark compact-logo" src="assets/images/Logo_SHORT.webp" width="628" height="488" alt="MoGraph VADIM logo" loading="lazy"></span>
+              <img loading="lazy" alt="Vadim Li in a black T-shirt against lime" src="assets/images/lukas-identity-neck.webp">
+              <h3>Hi, I’m <em>Vadim<br> Li.</em> Nice to<br> meet you.</h3>
+            </article>
+            <article class="stat-card panel cut">
+              <div class="stat-marks"><img class="wordmark compact-logo" src="assets/images/Logo_SHORT.webp" width="628" height="488" alt="MoGraph VADIM logo" loading="lazy"></div>
+              <h3>Less noise,<br>more<br>meaning</h3>
+              <div class="stat"><strong>98<em>%</em></strong><span class="mono">Client<br>satisfaction</span></div>
+            </article>
+            <a class="case-card panel cut" href="#work">
+              <div class="case-head"><span class="mono">View<br>case study</span><span class="trailing" aria-hidden="true">↗</span></div>
+              <div class="case-code mono">UZUM</div>
+              <img class="case-project-image" loading="lazy" alt="Uzum shopping app on a phone surrounded by purple and gold ribbons" src="assets/images/UZUM.png">
+              <h3>New case<br>study is<br>out now!</h3>
+            </a>
+          </div>
+        </div>
+      </section>
+      <section class="services section-space" id="services" tabindex="-1" aria-labelledby="services-title">
+        <div class="grid-shell services-inner">
+          <div class="services-head">
+            <h2 class="display services-title" id="services-title"><span>Less noise.</span><span>More <em>reasons</em></span></h2>
+            <p class="mono services-note">The difference is<br>in the details.</p>
+            <div class="services-actions">
+              <span class="mono"><b class="lime">©</b> 2020 — 2026</span>
+              <a class="action" href="#contact"><span>Let’s talk</span><span class="trailing" aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+          <div class="services-body">
+            <div class="service-portrait">
+              <img loading="lazy" alt="Grayscale portrait of the designer with horizontal motion blur" src="assets/images/services-identity-neck.webp">
+              <div class="portrait-brand">
+                <span class="portrait-wordmark"><img class="wordmark" src="assets/images/portfolio-logo.webp" width="1679" height="539" alt="MoGraph VADIM logo" loading="lazy"></span>
+                <span aria-hidden="true">⌄</span>
+              </div>
+              <p class="portrait-note mono">Design with<br>purpose, build<br>with care.</p>
+              <span class="portrait-year mono"><em>©</em> — ’20 – 26</span>
+            </div>
+            <div class="accordion">
+              <article class="service-row cut">
+                <h3>
+                  <button type="button" id="service-trigger-0" aria-controls="service-panel-0" aria-expanded="false">
+                    <img class="service-icon" loading="lazy" alt="" src="assets/icons/strategy.webp">
+                    <span class="service-name"><span>Strategy</span> <span>First</span></span>
+                    <span class="service-state" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div class="service-detail" id="service-panel-0" aria-labelledby="service-trigger-0" inert>
+                  <div class="service-detail-content">
+                    <p class="mono">Find the clearest idea first. Give every screen a reason to exist.</p>
+                  </div>
+                </div>
+              </article>
+              <article class="service-row cut">
+                <h3>
+                  <button type="button" id="service-trigger-1" aria-controls="service-panel-1" aria-expanded="false">
+                    <img class="service-icon" loading="lazy" alt="" src="assets/icons/chat.webp">
+                    <span class="service-name"><span>Direct</span> <span>Collaboration</span></span>
+                    <span class="service-state" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div class="service-detail" id="service-panel-1" aria-labelledby="service-trigger-1" inert>
+                  <div class="service-detail-content">
+                    <p class="mono">Work directly with the designer. Share feedback early and make decisions together.</p>
+                  </div>
+                </div>
+              </article>
+              <article class="service-row cut">
+                <h3>
+                  <button type="button" id="service-trigger-2" aria-controls="service-panel-2" aria-expanded="false">
+                    <img class="service-icon" loading="lazy" alt="" src="assets/icons/code.webp">
+                    <span class="service-name"><span>Developer-Ready</span> <span>Files</span></span>
+                    <span class="service-state" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div class="service-detail" id="service-panel-2" aria-labelledby="service-trigger-2" inert>
+                  <div class="service-detail-content">
+                    <p class="mono">Organized layers, clean components, and a smooth handoff your dev team will thank you for.</p>
+                    <img loading="lazy" alt="Designer holding a lime portfolio board" src="assets/images/handoff.webp">
+                  </div>
+                </div>
+              </article>
+              <article class="service-row cut">
+                <h3>
+                  <button type="button" id="service-trigger-3" aria-controls="service-panel-3" aria-expanded="false">
+                    <img class="service-icon" loading="lazy" alt="" src="assets/icons/launch.webp">
+                    <span class="service-name"><span>Support</span> <span>After</span> <span>Launch</span></span>
+                    <span class="service-state" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div class="service-detail" id="service-panel-3" aria-labelledby="service-trigger-3" inert>
+                  <div class="service-detail-content">
+                    <p class="mono">A second pair of eyes after launch, plus help making the first round of updates.</p>
+                  </div>
+                </div>
+              </article>
+              <article class="service-row cut">
+                <h3>
+                  <button type="button" id="service-trigger-4" aria-controls="service-panel-4" aria-expanded="false">
+                    <img class="service-icon" loading="lazy" alt="" src="assets/icons/speed.webp">
+                    <span class="service-name"><span>Fast</span> <span>Turnaround</span></span>
+                    <span class="service-state" aria-hidden="true"></span>
+                  </button>
+                </h3>
+                <div class="service-detail" id="service-panel-4" aria-labelledby="service-trigger-4" inert>
+                  <div class="service-detail-content">
+                    <p class="mono">Focused milestones and a clear timeline keep the work moving from kickoff to launch.</p>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="showreel" aria-label="Vadim Li motion design showreel">
+        <div class="showreel-media">
+          <video class="showreel-video" data-src="assets/video/showreel.mp4" poster="assets/video/showreel-poster.webp"
+            width="1080" height="1080" preload="none" autoplay muted loop playsinline disablepictureinpicture></video>
+        </div>
+      </section>
+      <section class="work section-space" id="work" tabindex="-1" aria-labelledby="work-title">
+        <div class="grid-shell">
+          <div class="work-head">
+            <div class="filters" role="group" aria-label="Filter selected work">
+              <button type="button" class="mono" aria-pressed="false">UI/UX</button>
+              <button type="button" class="mono" aria-pressed="false">Web Design</button>
+              <button type="button" class="mono" aria-pressed="true">All</button>
+              <button type="button" class="mono" aria-pressed="false">Branding</button>
+              <button type="button" class="mono" aria-pressed="false">Art Direction</button>
+            </div>
+            <p class="work-note mono"><span>© — ’20–26</span><small>Design<br>with purpose</small></p>
+            <h2 class="display work-title" id="work-title"><span>Work that</span><span>Shakes up</span><span>The <em>grid</em></span></h2>
+          </div>
+          <div class="gallery" aria-label="Selected Work carousel">
+            <div class="gallery-head">
+              <div class="arrows">
+                <button type="button" aria-label="Previous project"><span aria-hidden="true">‹</span></button>
+                <button type="button" aria-label="Next project"><span aria-hidden="true">›</span></button>
+              </div>
+            </div>
+            <div class="gallery-viewport">
+              <div class="gallery-track">
+                <article class="project-card is-featured" data-project="uzum" data-categories="Branding|Art Direction">
+                  <div class="project-info mono">
+                    <span>2026</span>
+                    <h3 tabindex="-1">Uzum</h3>
+                    <p>Brand Campaign</p>
+                  </div>
+                  <button class="project-tile" type="button" aria-label="Feature Uzum" disabled>
+                    <span class="project-crop cut"><img loading="lazy" alt="Uzum shopping app on a phone surrounded by purple and gold ribbons" src="assets/images/UZUM.png"></span>
+                  </button>
+                </article>
+                <article class="project-card" data-project="bay-resort" data-categories="Web Design" hidden>
+                  <div class="project-info mono" aria-hidden="true">
+                    <span>2022</span>
+                    <h3 tabindex="-1">Bay Resort</h3>
+                    <p>Website</p>
+                  </div>
+                  <button class="project-tile" type="button" aria-label="Feature Bay Resort">
+                    <span class="project-crop cut"><img loading="lazy" alt="Isometric beach scene with a blue-roofed hut and turquoise water" src="assets/images/Beach.png"></span>
+                  </button>
+                </article>
+                <article class="project-card" data-project="mclaren" data-categories="Branding|Art Direction" hidden>
+                  <div class="project-info mono" aria-hidden="true">
+                    <span>2022</span>
+                    <h3 tabindex="-1">McLaren Automotive</h3>
+                    <p>Visualization</p>
+                  </div>
+                  <button class="project-tile" type="button" aria-label="Feature McLaren Automotive">
+                    <span class="project-crop cut"><img loading="lazy" alt="Gold McLaren on a circular platform in a lit garage" src="assets/images/McLaren.png"></span>
+                  </button>
+                </article>
+                <article class="project-card" data-project="clari-fi" data-categories="UI/UX|Web Design" hidden>
+                  <div class="project-info mono" aria-hidden="true">
+                    <span>2022</span>
+                    <h3 tabindex="-1">Clari-Fi</h3>
+                    <p>Software as Service</p>
+                  </div>
+                  <button class="project-tile" type="button" aria-label="Feature Clari-Fi">
+                    <span class="project-crop cut"><img loading="lazy" alt="Clari-Fi wordmark over a blue interface and a wave of light" src="assets/images/SaaS.png"></span>
+                  </button>
+                </article>
+                <article class="project-card" data-project="tmnt" data-categories="Art Direction" hidden>
+                  <div class="project-info mono" aria-hidden="true">
+                    <span>2024</span>
+                    <h3 tabindex="-1">TMNT</h3>
+                    <p>Animation Production</p>
+                  </div>
+                  <button class="project-tile" type="button" aria-label="Feature TMNT">
+                    <span class="project-crop cut"><img loading="lazy" alt="Michelangelo in an orange mask against a blue comic-book background" src="assets/images/TMNT.png"></span>
+                  </button>
+                </article>
+              </div>
+            </div>
+            <span class="gallery-status" aria-live="polite" aria-atomic="true"></span>
+          </div>
+        </div>
+      </section>
+      <section class="testimonials section-space" aria-labelledby="testimonials-title">
+        <div class="grid-shell">
+          <div class="testimonials-head">
+            <h2 class="display testimonials-title" id="testimonials-title"><span>Kind <em>words</em></span><span>Bold work</span></h2>
+            <p class="mono">Built to stay with<br>you — long after the<br>first scroll.</p>
+          </div>
+          <div class="testimonial-strip">
+            <div class="testimonial-attribution">
+              <button type="button" aria-label="Previous testimonial">⌃</button>
+              <div class="testimonial-credit">
+                <p inert><strong>— Bay Resort</strong><span class="mono">Website</span></p>
+                <p inert><strong>— McLaren Automotive</strong><span class="mono">Visualization</span></p>
+                <p><strong>— Uzum</strong><span class="mono">Brand Campaign</span></p>
+                <p inert><strong>— TMNT</strong><span class="mono">Animation Production</span></p>
+                <p inert><strong>— Clari-Fi</strong><span class="mono">Software as Service</span></p>
+              </div>
+              <button type="button" aria-label="Next testimonial">⌄</button>
+            </div>
+            <div class="thumbnail-rail" role="group" aria-label="Choose a testimonial draft">
+              <button type="button" aria-label="Read draft testimonial for Bay Resort" aria-pressed="false">
+                <img class="cut" loading="lazy" width="537" height="718" alt="" src="assets/images/mara.webp">
+              </button>
+              <button type="button" aria-label="Read draft testimonial for McLaren Automotive" aria-pressed="false">
+                <img class="cut" loading="lazy" width="537" height="718" alt="" src="assets/images/elliot.webp">
+              </button>
+              <button type="button" aria-label="Read draft testimonial for Uzum" aria-pressed="true">
+                <img class="cut" loading="lazy" width="629" height="612" alt="" src="assets/images/felix.webp">
+              </button>
+              <button type="button" aria-label="Read draft testimonial for TMNT" aria-pressed="false">
+                <img class="cut" loading="lazy" width="537" height="718" alt="" src="assets/images/nico.webp">
+              </button>
+              <button type="button" aria-label="Read draft testimonial for Clari-Fi" aria-pressed="false">
+                <img class="cut" loading="lazy" width="537" height="718" alt="" src="assets/images/samira.webp">
+              </button>
+            </div>
+            <div class="quote-wrap" aria-live="polite">
+              <div class="quote-panel panel cut" data-project="bay-resort" inert>
+                <span class="quote-glyph" aria-hidden="true">“</span>
+                <figure class="quote-top">
+                  <img class="cut" loading="lazy" alt="Bay Resort project preview" src="assets/images/Beach.png">
+                  <figcaption><strong><span class="stars" aria-hidden="true">★★★★★</span> 5.0 / 5.0</strong><span class="mono">Mara Klein · Client review</span><span class="mono testimonial-sample">Sample data</span></figcaption>
+                </figure>
+                <blockquote class="mono">Vadim captured the resort’s atmosphere in a welcoming website. The imagery and design give visitors a clear sense of the destination.</blockquote>
+              </div>
+              <div class="quote-panel panel cut" data-project="mclaren" inert>
+                <span class="quote-glyph" aria-hidden="true">“</span>
+                <figure class="quote-top">
+                  <img class="cut" loading="lazy" alt="McLaren Automotive project preview" src="assets/images/McLaren.png">
+                  <figcaption><strong><span class="stars" aria-hidden="true">★★★★★</span> 4.8 / 5.0</strong><span class="mono">Elliot Voss · Client review</span><span class="mono testimonial-sample">Sample data</span></figcaption>
+                </figure>
+                <blockquote class="mono">Vadim brought the car’s character to life through cinematic lighting, precise materials, and compositions that highlight its design.</blockquote>
+              </div>
+              <div class="quote-panel panel cut" data-project="uzum">
+                <span class="quote-glyph" aria-hidden="true">“</span>
+                <figure class="quote-top">
+                  <img class="cut" loading="lazy" alt="Uzum project preview" src="assets/images/UZUM.png">
+                  <figcaption><strong><span class="stars" aria-hidden="true">★★★★★</span> 4.9 / 5.0</strong><span class="mono">Felix Bauer · Client review</span><span class="mono testimonial-sample">Sample data</span></figcaption>
+                </figure>
+                <blockquote class="mono">Vadim created dynamic visuals that feel unmistakably Uzum. Each scene advances the campaign’s story and reinforces the brand identity.</blockquote>
+              </div>
+              <div class="quote-panel panel cut" data-project="tmnt" inert>
+                <span class="quote-glyph" aria-hidden="true">“</span>
+                <figure class="quote-top">
+                  <img class="cut" loading="lazy" alt="TMNT project preview" src="assets/images/TMNT.png">
+                  <figcaption><strong><span class="stars" aria-hidden="true">★★★★★</span> 5.0 / 5.0</strong><span class="mono">Nico Holm · Client review</span><span class="mono testimonial-sample">Sample data</span></figcaption>
+                </figure>
+                <blockquote class="mono">Vadim used movement, timing, and composition to tell a clear story while staying true to the project’s artistic direction.</blockquote>
+              </div>
+              <div class="quote-panel panel cut" data-project="clari-fi" inert>
+                <span class="quote-glyph" aria-hidden="true">“</span>
+                <figure class="quote-top">
+                  <img class="cut" loading="lazy" alt="Clari-Fi project preview" src="assets/images/SaaS.png">
+                  <figcaption><strong><span class="stars" aria-hidden="true">★★★★★</span> 4.9 / 5.0</strong><span class="mono">Samira Cole · Client review</span><span class="mono testimonial-sample">Sample data</span></figcaption>
+                </figure>
+                <blockquote class="mono">Vadim used motion graphics to clarify a complex software product, making the presentation engaging and the concept easier to understand.</blockquote>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contact" tabindex="-1">
+      <div class="footer-atmosphere" aria-hidden="true"></div>
+      <div class="footer-panel">
+        <div class="footer-studio">
+          <a class="footer-brand" href="#home">
+            <img class="wordmark" src="assets/images/portfolio-logo.webp" width="1679" height="539" alt="MoGraph VADIM logo" loading="lazy">
+          </a>
+          <p>Designing bold<br>landing pages that make<br>every scroll count.</p>
+          <div class="socials" aria-label="Social platforms">
+            <a href="https://www.linkedin.com/in/vadim-li-828b34389/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://wa.me/998501736967?s=t" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg class="footer-whatsapp" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <path d="M12 2.25a9.75 9.75 0 0 0-8.43 14.66L2.2 22l5.22-1.36A9.75 9.75 0 1 0 12 2.25Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+                <path d="M8.14 6.75c-.25-.55-.5-.55-.74-.56h-.63c-.22 0-.58.08-.88.42-.3.33-1.15 1.12-1.15 2.74 0 1.62 1.18 3.18 1.35 3.4.17.22 2.28 3.66 5.62 4.98 2.77 1.09 3.34.87 3.94.82.6-.06 1.95-.8 2.22-1.57.27-.77.27-1.43.19-1.56-.08-.14-.3-.22-.63-.39s-1.95-.96-2.25-1.07c-.3-.11-.52-.16-.74.17s-.85 1.07-1.04 1.29c-.19.22-.38.25-.71.08s-1.4-.51-2.66-1.64c-.98-.88-1.65-1.97-1.84-2.3s-.02-.51.15-.68c.15-.15.33-.38.49-.57.17-.19.22-.33.33-.55.11-.22.06-.41-.03-.58-.08-.17-.73-1.79-.99-2.43Z" fill="currentColor"/>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/s_lee.va/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+              <svg width=".856em" height=".7em" viewBox="0 0 24 24" aria-hidden="true" focusable="false" style="transition: color 220ms ease-in-out">
+                <rect x="2" y="2" width="20" height="20" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="12" cy="12" r="4.5" fill="none" stroke="currentColor" stroke-width="2"/>
+                <circle cx="18" cy="6" r="1.25" fill="currentColor"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-main">
+          <nav aria-label="Footer navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+          </nav>
+          <div class="footer-contact">
+            <h2>Contact</h2>
+            <address class="mono">
+              <a href="mailto:vl200549@gmail.com">vl200549@gmail.com</a>
+              <a href="tel:+998501736967">+998 50 173 69 67</a>
+              <span>Sergeli-7, 100085 <br>Tashkent, Uzbekistan</span>
+            </address>
+            <p class="mono">Available for 2027<br>Tashkent, UZ <em>· Est. 2017</em></p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <small>©2026 Vadim Li. All rights reserved.</small>
+          <div>
+            <button type="button" data-dialog="privacy-dialog">Privacy Policy</button>
+            <button type="button" data-dialog="terms-dialog">Terms &amp; Conditions</button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-graphic" aria-hidden="true">
+        <img class="wordmark" src="assets/images/portfolio-logo.webp" width="1679" height="539" alt="">
+      </div>
+      <dialog class="utility-dialog" aria-labelledby="utility-title" id="privacy-dialog">
+        <form method="dialog">
+          <button class="trailing" aria-label="Close dialog">×</button>
+        </form>
+        <h2 id="utility-title">Privacy Policy</h2>
+        <p>This portfolio has no account, analytics, or contact form. Contact links open your email or phone app.</p>
+      </dialog>
+      <dialog class="utility-dialog" aria-labelledby="terms-title" id="terms-dialog">
+        <form method="dialog">
+          <button class="trailing" aria-label="Close dialog">×</button>
+        </form>
+        <h2 id="terms-title">Terms &amp; Conditions</h2>
+        <p>This portfolio contains sample projects and testimonials. Ask Vadim Li before reusing the site’s artwork.</p>
+      </dialog>
+    </footer>
+  </div>
+</body>
+</html>

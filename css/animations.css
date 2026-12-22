@@ -1,0 +1,330 @@
+/* Original transition timing and reduced-motion behavior. */
+html {
+  scroll-behavior: smooth;
+}
+
+.action {
+  transition: background .2s;
+}
+
+.arrows button {
+  transition: background .2s,color .2s;
+}
+
+.preview-image img {
+  transition: filter .2s;
+}
+
+.project-tile img {
+  transition: filter .22s;
+}
+
+.filters button {
+  transition: color 240ms ease;
+}
+
+.gallery-head .arrows button {
+  transition: background-color 220ms ease-in-out, color 220ms ease-in-out, border-color 220ms ease-in-out;
+}
+
+.thumbnail-rail button {
+  transition: opacity .2s;
+}
+
+.header {
+  --menu-ease: cubic-bezier(.22, 1, .36, 1);
+  --menu-exit-ease: cubic-bezier(.45, 0, .55, 1);
+}
+
+.menu-label {
+  display: grid;
+}
+
+.menu-label > span {
+  grid-area: 1 / 1;
+  justify-self: start;
+  white-space: nowrap;
+  transition: opacity 200ms ease, translate 200ms var(--menu-ease);
+}
+
+.menu-label-close,
+.menu-toggle[aria-expanded="true"] .menu-label-open {
+  max-inline-size: 0;
+  opacity: 0;
+}
+
+.menu-label-close {
+  translate: 0 3px;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-label-open {
+  translate: 0 -3px;
+}
+
+.menu-toggle[aria-expanded="true"] .menu-label-close {
+  max-inline-size: none;
+  opacity: 1;
+  translate: none;
+}
+
+.header .menu {
+  background: linear-gradient(#181818, #181818) top / 100% 1px no-repeat border-box;
+  clip-path: inset(0 0 100%);
+  opacity: 0;
+  visibility: hidden;
+  /* Collapse the backdrop while the links finish fading inside the existing clip. */
+  transition: background-size 460ms var(--menu-exit-ease) 147ms,
+    opacity 460ms var(--menu-exit-ease) 147ms,
+    clip-path 0s linear 607ms, visibility 0s linear 607ms;
+}
+
+.header .menu:not([inert]) {
+  background-size: 100% calc(100% + 1px);
+  clip-path: inset(0 0 0%);
+  opacity: 1;
+  visibility: visible;
+  transition: clip-path 460ms var(--menu-ease), background-size 460ms var(--menu-ease),
+    opacity 340ms var(--menu-ease), visibility 0s;
+}
+
+.header .menu > a:nth-child(2) { --menu-order: 1; }
+.header .menu > a:nth-child(3) { --menu-order: 2; }
+.header .menu > a:nth-child(4) { --menu-order: 3; }
+.header .menu > a:nth-child(5) { --menu-order: 4; }
+
+.header .menu > a {
+  opacity: 0;
+  translate: 0 -8px;
+  transition: opacity 340ms var(--menu-exit-ease), translate 340ms var(--menu-exit-ease),
+    color var(--press-duration, 0ms) ease-out;
+  transition-delay: calc((4 - var(--menu-order, 0)) * 58ms), calc((4 - var(--menu-order, 0)) * 58ms), 0s;
+}
+
+.header .menu:not([inert]) > a {
+  opacity: 1;
+  translate: none;
+  transition: opacity 340ms var(--menu-ease), translate 340ms var(--menu-ease),
+    color var(--press-duration, 0ms) ease-out;
+  transition-delay: calc(35ms + var(--menu-order, 0) * 58ms), calc(35ms + var(--menu-order, 0) * 58ms), 0s;
+}
+
+.header .menu:not([inert]):has(> a:focus-visible) {
+  clip-path: inset(0);
+  transition: none;
+}
+
+.header .menu:not([inert]) > a:focus-visible {
+  transition: none;
+}
+
+.service-row {
+  --service-motion: 550ms;
+  --service-ease: cubic-bezier(.22, 1, .36, 1);
+}
+
+.service-row button {
+  transition: min-block-size var(--service-motion) var(--service-ease);
+}
+
+.service-row::before,
+.service-row::after {
+  transition: opacity 350ms var(--service-ease);
+}
+
+.service-icon {
+  transition: inset-block-start 500ms var(--service-ease), translate 500ms var(--service-ease);
+}
+
+.service-name {
+  transition: inset-block-start var(--service-motion) var(--service-ease),
+    inset-inline-start var(--service-motion) var(--service-ease),
+    translate var(--service-motion) var(--service-ease), color 350ms var(--service-ease);
+}
+
+.service-state {
+  transition: inset-block-start 500ms var(--service-ease), translate 500ms var(--service-ease),
+    background-color 300ms var(--service-ease), color 300ms var(--service-ease);
+}
+
+.service-state::before,
+.service-state::after {
+  transition: opacity 300ms var(--service-ease), rotate 300ms var(--service-ease);
+}
+
+.service-detail {
+  transition: grid-template-rows var(--service-motion) var(--service-ease),
+    opacity 230ms var(--service-ease);
+}
+
+.service-detail-content {
+  translate: 0 12px;
+  transition: translate 260ms var(--service-ease);
+}
+
+.service-row.is-open .service-detail {
+  transition: grid-template-rows var(--service-motion) var(--service-ease),
+    opacity 400ms var(--service-ease) 110ms;
+}
+
+.service-row.is-open .service-detail-content {
+  translate: none;
+  transition: translate 400ms var(--service-ease) 110ms;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior: auto!important;
+    transition: none!important;
+    animation: none!important;
+  }
+
+}
+
+/* Temporary logo intro */
+.site-intro {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  place-items: center;
+  background: #000;
+  touch-action: none;
+}
+
+html[data-intro] .site-intro {
+  display: grid;
+}
+
+.intro-stage {
+  position: relative;
+  width: min(96vw, 1060px, 196vh);
+  aspect-ratio: 1662 / 738;
+}
+
+.intro-stage video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.intro-logo {
+  /* Visible artwork bounds in the 1662 × 738 final video frame. */
+  position: absolute;
+  top: 26.423%;
+  left: 10.289%;
+  width: 75.752%;
+  height: auto;
+  opacity: 0;
+  transform-origin: top left;
+}
+
+.site-intro .intro-logo.is-flying {
+  position: fixed;
+  opacity: 1;
+}
+
+html[data-intro="reveal"] .site-intro {
+  z-index: 7;
+}
+
+html[data-intro="reveal"] .header::before,
+html[data-intro="reveal"] .menu-toggle,
+html[data-intro="reveal"] .header-contact {
+  animation: intro-header-reveal 420ms ease-out both;
+}
+
+@keyframes intro-header-reveal {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html[data-intro] .site-intro {
+    display: none;
+  }
+}
+
+/* Initial state is applied only when scroll reveals are initialized. */
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-reveal-pending {
+    opacity: 0;
+  }
+}
+
+@media (hover: none), (pointer: coarse) {
+  #site {
+    --press-duration: 300ms;
+  }
+
+  #site .is-pressed {
+    --press-duration: 80ms;
+  }
+
+  .menu-toggle,.filters button,.testimonial-attribution button,
+  .footer-main nav a,.socials a,.footer-contact a,.footer-bottom button,
+  .hero-preview .preview-head .arrows button {
+    transition: color var(--press-duration) ease-out;
+  }
+
+  .action,.service-row button {
+    transition: background-color var(--press-duration) ease-out;
+  }
+
+  .action .trailing,.case-card .trailing,.gallery .gallery-head .arrows button {
+    transition: background-color var(--press-duration) ease-out,
+      color var(--press-duration) ease-out, border-color var(--press-duration) ease-out;
+  }
+
+  .menu-toggle .mark,.header-contact .action .trailing,.preview-image img,.project-tile img {
+    transition: filter var(--press-duration) ease-out;
+  }
+
+  .thumbnail-rail button {
+    transition: opacity var(--press-duration) ease-out;
+  }
+
+  .menu-toggle.is-pressed,.header .menu a.is-pressed,.filters button.is-pressed,
+  .testimonial-attribution button.is-pressed,.footer-main nav a.is-pressed,.socials a.is-pressed,
+  .footer-contact a.is-pressed,.footer-bottom button.is-pressed,.hero-preview .preview-head .arrows button.is-pressed {
+    color: var(--lime);
+  }
+
+  .menu-toggle.is-pressed .mark {
+    filter: brightness(1.25);
+  }
+
+  .action.is-pressed {
+    background-color: #ffffff28;
+  }
+
+  .action.is-pressed .trailing,.case-card.is-pressed .trailing,
+  .gallery .gallery-head .arrows button.is-pressed:not(:disabled) {
+    background-color: var(--lime);
+    color: var(--canvas);
+  }
+
+  .header-contact .action.is-pressed .trailing {
+    filter: brightness(.85);
+  }
+
+  .service-row button.is-pressed {
+    background-color: #ffffff0a;
+  }
+
+  .gallery .gallery-head .arrows button.is-pressed:not(:disabled) {
+    border-color: var(--lime);
+  }
+
+  .preview-image.is-pressed img {
+    filter: brightness(.8);
+  }
+
+  .project-tile.is-pressed img {
+    filter: grayscale(0);
+  }
+
+  .thumbnail-rail button.is-pressed:not([aria-pressed=true]):not([data-centered]) {
+    opacity: .8;
+  }
+}
